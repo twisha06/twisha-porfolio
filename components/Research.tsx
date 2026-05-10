@@ -8,7 +8,7 @@ const papers = [
     id: '01',
     title: 'Early Detection of Alzheimer\'s Disease Using Machine Learning Techniques',
     venue: 'SVNIT Research Conference',
-    status: 'Published & Presented',
+    status: 'Presented',
     statusColor: 'text-accent border-accent/30',
     year: '2024',
     summary:

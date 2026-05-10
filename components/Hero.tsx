@@ -66,7 +66,7 @@ export default function Hero() {
         className="absolute top-32 right-6 md:right-20 hidden md:flex items-center gap-2 border border-border-bright rounded-full px-4 py-2 text-xs font-mono text-muted-fg bg-surface/40 backdrop-blur-sm"
       >
         <span className="w-1.5 h-1.5 rounded-full bg-accent" />
-        CE student @ Nirma University
+        CSE student @ Adani University
       </motion.div>
 
       <div className="max-w-7xl mx-auto w-full">
